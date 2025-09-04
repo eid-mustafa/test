@@ -1,0 +1,521 @@
+
+
+
+body
+{
+    background:rgb(9, 23, 38);
+}
+
+a 
+{
+    list-style: none;
+    text-decoration: none;
+}
+
+p.social 
+{
+    display:block ;
+    display: flex;
+    justify-content: center;
+    color: red;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+h3 
+{
+    font-size: 90%;
+    display: inline;
+    font-weight: normal;
+}
+
+
+
+
+
+
+/* للهواتف */
+
+@media (max-width:650px) 
+{
+
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+}
+
+
+
+.body
+{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:rgb(9, 23, 38);
+}
+
+.header 
+{
+    height:90%;
+    width: 90%;
+    border-radius: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:
+    linear-gradient(hsla(254, 100%, 50%, 0.684),
+    rgba(9, 128, 175, 0.456))
+    ,url(screen-7.jpg)
+    ;
+}
+
+div.profile 
+{
+    display: flex;  
+    margin-top: 4px; 
+    margin-left: 6px; 
+}
+
+
+
+.img-profile
+{
+    width: 110px;
+    height: 110px;
+    overflow: hidden;
+    border-radius: 55px;
+    border: #ffffff double 2px;
+}
+
+img 
+{
+    height: 100%;
+    width: 100%;
+}
+
+.name 
+{
+    font-size: 9px;
+    margin: 18px 10px;
+} 
+
+h1 
+{
+    margin-bottom: 5px;
+}
+
+div.header div ul 
+{
+    height: 5vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+    margin-bottom: 13px;
+}
+
+div.header div ul li 
+{
+    list-style: none;
+}
+
+div.header div ul li a 
+{
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+div.header div ul li a:hover 
+{
+    color: red;
+    font-size: 15px;
+    transition-delay: .5s;
+}
+
+*::selection
+{
+    background-color: black;
+}
+
+
+div.content 
+{
+    margin: 12px;
+    font-size: 12px;
+    display: flex;
+    justify-content: center;   
+}
+
+div.content div
+{
+    background-color: rgba(0, 0, 0, 0.484);
+    width: 90%;
+    height: 50%;
+    border-radius: 30px;
+    padding: 18px ;
+}
+
+
+
+div.footer 
+{
+    height: 60px;
+    background:rgb(9, 23, 38);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+
+div.footer li a img
+{
+    width: 30px;
+    height: 30px;
+    border-radius: 30px;
+}
+
+div.footer li
+{
+    list-style: none;
+}
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* للتابلت */
+
+@media (min-width:651px) and (max-width:1150px)  
+{
+
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+}
+
+
+
+.body
+{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:rgb(9, 23, 38);
+}
+
+.header 
+{
+    height:90%;
+    width: 90%;
+    border-radius: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:
+    linear-gradient(hsla(254, 100%, 50%, 0.684),
+    rgba(9, 128, 175, 0.456))
+    ,url(screen-7.jpg)
+    ;
+}
+
+div.profile 
+{
+    display: flex;  
+    margin-top: 10px; 
+    margin-left: 17px; 
+
+}
+
+
+
+.img-profile
+{
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    border-radius: 75px;
+    border: #ffffff double 3px;
+}
+
+img 
+{
+    height: 100%;
+    width: 100%;
+}
+
+.name 
+{
+    font-size: 15px;
+    margin: 33px 15px;
+} 
+
+h1 
+{
+    margin-bottom: 8px;
+}
+
+div.header div ul 
+{
+    height: 5vh;
+    width: 70%;
+    position: relative;
+    left: 30%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 18px;
+}
+
+div.header div ul li 
+{
+    list-style: none;
+}
+
+div.header div ul li a 
+{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+div.header div ul li a:hover 
+{
+    color: red;
+    font-size: 18px;
+    transition-delay: .03s;
+}
+
+*::selection
+{
+    background-color: black;
+}
+
+
+div.content 
+{
+    margin: 15px;
+    padding: 5px;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;   
+    height: 40%;
+}
+
+div.content div
+{
+    background-color: rgba(0, 0, 0, 0.474);
+    width: 90%;
+    border-radius: 30px;
+    padding: 20px ;
+}
+
+
+
+div.footer 
+{
+    height: 70px;
+    display: flex;    
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+div.footer li a img
+{
+    width: 40px;
+    height: 40px;
+    border-radius: 30px;
+}
+
+div.footer li
+{
+    list-style: none;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* للشاشات الكبيرة */
+
+@media (min-width:1151px)  
+{
+
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+    font-family: sans-serif;
+}
+
+
+
+.body
+{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:rgb(9, 23, 38);
+}
+
+.header 
+{
+    height:90%;
+    width: 90%;
+    border-radius: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image:
+    linear-gradient(hsla(254, 100%, 50%, 0.684),
+    rgba(9, 128, 175, 0.456))
+    ,url(screen-7.jpg)
+    ;
+}
+
+div.profile 
+{
+    display: flex;  
+    margin-top: 10px; 
+    margin-left: 15px; 
+
+}
+
+
+
+.img-profile
+{
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 100px;
+    border: #ffffff double 3px;
+}
+
+img 
+{
+    height: 100%;
+    width: 100%;
+}
+
+.name 
+{
+    font-size: 23px;
+    margin: 40px 25px;
+} 
+
+h1 
+{
+    margin-bottom: 10px;
+}
+
+div.header div ul 
+{
+    height: 5vh;
+    width: 70%;
+    position: relative;
+    left: 30%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 18px;
+}
+
+div.header div ul li 
+{
+    list-style: none;
+}
+
+div.header div ul li a 
+{
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+div.header div ul li a:hover 
+{
+    color: red;
+    font-size: 25px;
+    transition-delay: .02s;
+}
+
+*::selection
+{
+    background-color: black;
+}
+
+
+div.content 
+{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;   
+}
+
+div.content div
+{
+    background-color: rgba(0, 0, 0, 0.455);
+    width: 90%;
+    height: 35vh;
+    border-radius: 30px;
+    padding: 10px 20px ;
+}
+
+
+
+div.footer 
+{
+    height: 75px;
+    display: flex;  
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+div.footer li a img
+{
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+}
+
+div.footer li
+{
+    list-style: none;
+}
+
+
+}
+
+
